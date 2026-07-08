@@ -1,0 +1,72 @@
+{
+  "skillId": "handstand",
+  "name": "Handstand",
+  "jointLoad": ["wrist", "shoulder"],
+  "nodes": [
+    {
+      "id": "hs-1-wrists-and-line",
+      "name": "Wrists and Body Line",
+      "prerequisites": [],
+      "entryCriterion": {"metric": "holdSeconds", "value": 30, "exerciseId": "plank"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 45, "exerciseId": "wall-plank-hold"},
+      "drills": {
+        "regression": {"exerciseId": "wrist-prep-circuit", "dosage": "5 min before every hand-balancing session, no exceptions"},
+        "current": {"exerciseId": "wall-plank-hold", "dosage": "4 x 20-40 s, shoulders pushed long, rest 90 s"},
+        "progression": {"exerciseId": "wall-walk", "dosage": "2 x 2 partial walks, only as high as the walk down stays controlled"}
+      },
+      "stopConditions": ["Wrist pain beyond mild stretching sensation: stop, more wrist prep and less volume", "Shoulders collapsing so the head sinks between the arms", "Lower back cramping from an arched line"]
+    },
+    {
+      "id": "hs-2-wall-walks",
+      "name": "Wall Walks",
+      "prerequisites": ["hs-1-wrists-and-line"],
+      "entryCriterion": {"metric": "reps", "value": 2, "exerciseId": "wall-walk"},
+      "exitCriterion": {"metric": "reps", "value": 5, "exerciseId": "wall-walk"},
+      "drills": {
+        "regression": {"exerciseId": "wall-plank-hold", "dosage": "3 x 30-45 s at a steeper angle each week"},
+        "current": {"exerciseId": "wall-walk", "dosage": "4-5 x 1 full walk up and down, rest 90 s, chest closer to the wall over time"},
+        "progression": {"exerciseId": "wall-handstand-hold", "dosage": "2 x 10-15 s chest-to-wall at the top of the last walks"}
+      },
+      "stopConditions": ["Cannot walk down with control: reduce height immediately", "Wrist ache that builds across the session", "Elbows bending near the top: strength not ready for the full wall handstand yet"]
+    },
+    {
+      "id": "hs-3-wall-handstand",
+      "name": "Wall Handstand",
+      "prerequisites": ["hs-2-wall-walks"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 20, "exerciseId": "wall-handstand-hold"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 60, "exerciseId": "wall-handstand-hold"},
+      "drills": {
+        "regression": {"exerciseId": "wall-walk", "dosage": "3 x 1 walk with a 10 s pause at the top"},
+        "current": {"exerciseId": "wall-handstand-hold", "dosage": "accumulate 2 min per session in 20-40 s chest-to-wall holds, rest 2 min between"},
+        "progression": {"exerciseId": "handstand-kick-up", "dosage": "5-8 kick-up attempts to a wall catch, soft and quiet"}
+      },
+      "stopConditions": ["Exiting by collapsing rather than walking down: end the session", "Ribs flaring into a hard banana that will not correct", "Wrist or forearm pain persisting after the session"]
+    },
+    {
+      "id": "hs-4-kick-up-and-balance",
+      "name": "Kick-up and First Balance",
+      "prerequisites": ["hs-3-wall-handstand"],
+      "entryCriterion": {"metric": "reps", "value": 5, "exerciseId": "handstand-kick-up"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 10, "exerciseId": "freestanding-handstand-hold"},
+      "drills": {
+        "regression": {"exerciseId": "crow-pose", "dosage": "3 x 20-30 s to train fingertip balance close to the ground"},
+        "current": {"exerciseId": "handstand-kick-up", "dosage": "10-15 kick-ups per session hunting the balance point, rest as needed, stop when quality drops"},
+        "progression": {"exerciseId": "freestanding-handstand-hold", "dosage": "collect 3-5 s holds; count only holds where the feet are quiet"}
+      },
+      "stopConditions": ["No practiced bail (cartwheel out): learn it against the wall before free attempts", "Wrists sore before the session starts: balance practice waits a day", "Crashing over backward repeatedly: kick softer, wall behind the hands"]
+    },
+    {
+      "id": "hs-5-freestanding",
+      "name": "Freestanding Handstand",
+      "prerequisites": ["hs-4-kick-up-and-balance"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 10, "exerciseId": "freestanding-handstand-hold"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 30, "exerciseId": "freestanding-handstand-hold"},
+      "drills": {
+        "regression": {"exerciseId": "wall-handstand-hold", "dosage": "3 x 45-60 s to keep the line and endurance honest"},
+        "current": {"exerciseId": "freestanding-handstand-hold", "dosage": "accumulate 2-3 min of balance time per session in short holds, 4-5 sessions per week works well here"},
+        "progression": {"exerciseId": "freestanding-handstand-hold", "dosage": "extend the single best hold; play with tuck and straddle leg shapes to deepen control"}
+      },
+      "stopConditions": ["Wrist pain that changes how you place the hands", "Quality collapsing late in the session: more short sessions beat one long one", "Shoulder fatigue causing bent-arm catches"]
+    }
+  ]
+}

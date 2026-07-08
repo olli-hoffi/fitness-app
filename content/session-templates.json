@@ -1,0 +1,675 @@
+{
+  "strength": [
+    {
+      "level": "beginner",
+      "title": "Full Body Foundations",
+      "purpose": "Groove the basic patterns and build a strength base with simple loads.",
+      "warmup": ["cat-cow", "bodyweight-squat", "band-pull-apart", "incline-push-up"],
+      "mainWork": [
+        {"exerciseId": "goblet-squat", "sets": 3, "reps": 10, "loadHint": "a dumbbell that leaves 2-3 reps in reserve", "restSeconds": 90},
+        {"exerciseId": "push-up", "sets": 3, "reps": 8, "loadHint": "elevate the hands if 8 is not there yet", "restSeconds": 90},
+        {"exerciseId": "dumbbell-row", "sets": 3, "reps": 10, "loadHint": "moderate, smooth pulls", "restSeconds": 90},
+        {"exerciseId": "glute-bridge", "sets": 3, "reps": 12, "loadHint": "bodyweight, 1 s squeeze at the top", "restSeconds": 60},
+        {"exerciseId": "plank", "sets": 3, "timeSeconds": 30, "loadHint": "strict line", "restSeconds": 60}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch"],
+      "fallbackYellow": {
+        "title": "Reduced Full Body",
+        "changes": "Two sets per exercise instead of three, drop the plank, keep loads a notch lighter. Same movements, smaller dose.",
+        "mainWork": [
+          {"exerciseId": "goblet-squat", "sets": 2, "reps": 10, "loadHint": "lighter than usual", "restSeconds": 90},
+          {"exerciseId": "push-up", "sets": 2, "reps": 8, "loadHint": "elevate hands if needed", "restSeconds": 90},
+          {"exerciseId": "dumbbell-row", "sets": 2, "reps": 10, "loadHint": "light and smooth", "restSeconds": 90}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Gentle Reset",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1200, "loadHint": "relaxed pace", "restSeconds": 0},
+          {"exerciseId": "cat-cow", "sets": 2, "reps": 8, "loadHint": "slow, with the breath", "restSeconds": 30},
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "4-4-4-4 rhythm", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "intermediate",
+      "title": "Barbell Basics",
+      "purpose": "Progress the main barbell lifts with enough volume to keep growing.",
+      "warmup": ["cat-cow", "bodyweight-squat", "band-pull-apart", "ankle-rocks"],
+      "mainWork": [
+        {"exerciseId": "back-squat", "sets": 4, "reps": 6, "loadHint": "2 reps in reserve on the last set", "restSeconds": 180},
+        {"exerciseId": "bench-press", "sets": 4, "reps": 6, "loadHint": "2 reps in reserve", "restSeconds": 180},
+        {"exerciseId": "barbell-row", "sets": 3, "reps": 8, "loadHint": "strict, no torso heave", "restSeconds": 120},
+        {"exerciseId": "romanian-deadlift", "sets": 3, "reps": 8, "loadHint": "moderate, full hamstring stretch", "restSeconds": 120},
+        {"exerciseId": "hollow-body-hold", "sets": 3, "timeSeconds": 30, "loadHint": "lower back pressed down", "restSeconds": 60}
+      ],
+      "cooldown": ["couch-stretch", "hamstring-stretch"],
+      "fallbackYellow": {
+        "title": "Reduced Barbell Day",
+        "changes": "Cut to three sets on the main lifts at 10 percent less load, drop the last two exercises.",
+        "mainWork": [
+          {"exerciseId": "back-squat", "sets": 3, "reps": 6, "loadHint": "10 percent lighter than planned", "restSeconds": 180},
+          {"exerciseId": "bench-press", "sets": 3, "reps": 6, "loadHint": "10 percent lighter than planned", "restSeconds": 180},
+          {"exerciseId": "barbell-row", "sets": 2, "reps": 8, "loadHint": "light and strict", "restSeconds": 120}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Movement Snack",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1500, "loadHint": "relaxed pace", "restSeconds": 0},
+          {"exerciseId": "deep-squat-hold", "sets": 3, "timeSeconds": 30, "loadHint": "relaxed, heels down", "restSeconds": 60},
+          {"exerciseId": "foam-rolling", "sets": 1, "timeSeconds": 480, "loadHint": "legs and upper back", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "advanced",
+      "title": "Heavy Lower and Upper",
+      "purpose": "Push top-end strength on the big lifts while keeping accessory quality high.",
+      "warmup": ["cat-cow", "ankle-rocks", "bodyweight-squat", "band-pull-apart", "scapular-pull-up"],
+      "mainWork": [
+        {"exerciseId": "back-squat", "sets": 5, "reps": 5, "loadHint": "top set 1-2 reps in reserve, back-offs at 90 percent of that", "restSeconds": 210},
+        {"exerciseId": "deadlift", "sets": 3, "reps": 4, "loadHint": "crisp speed off the floor, no grinders", "restSeconds": 240},
+        {"exerciseId": "overhead-press", "sets": 4, "reps": 6, "loadHint": "strict, braced", "restSeconds": 180},
+        {"exerciseId": "weighted-pull-up", "sets": 4, "reps": 5, "loadHint": "2.5-10 kg, full range", "restSeconds": 180},
+        {"exerciseId": "hip-thrust", "sets": 3, "reps": 8, "loadHint": "heavy with a 1 s top squeeze", "restSeconds": 120}
+      ],
+      "cooldown": ["couch-stretch", "hamstring-stretch", "shoulder-dislocates"],
+      "fallbackYellow": {
+        "title": "Volume Trim",
+        "changes": "Keep the first two lifts at three working sets and 10 percent less load, drop the rest.",
+        "mainWork": [
+          {"exerciseId": "back-squat", "sets": 3, "reps": 5, "loadHint": "10 percent lighter", "restSeconds": 180},
+          {"exerciseId": "overhead-press", "sets": 3, "reps": 6, "loadHint": "10 percent lighter", "restSeconds": 150},
+          {"exerciseId": "pull-up", "sets": 3, "reps": 6, "loadHint": "bodyweight only", "restSeconds": 120}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Restoration",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1800, "loadHint": "easy, outside if possible", "restSeconds": 0},
+          {"exerciseId": "foam-rolling", "sets": 1, "timeSeconds": 600, "loadHint": "slow, full body", "restSeconds": 0},
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 480, "loadHint": "breathe slowly", "restSeconds": 0}
+        ]
+      }
+    }
+  ],
+  "run-easy": [
+    {
+      "level": "beginner",
+      "title": "Easy Run-Walk",
+      "purpose": "Build the aerobic habit gently; walk breaks are part of the plan.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 1500, "paceZone": "E", "loadHint": "alternate 3 min jogging with 1 min walking as needed", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch"],
+      "fallbackYellow": {
+        "title": "Shorter Run-Walk",
+        "changes": "Cut to 15 minutes with more walking than jogging.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 900, "paceZone": "E", "loadHint": "mostly walking, sprinkle in short jogs", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Walk Instead",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1200, "loadHint": "relaxed stroll", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "intermediate",
+      "title": "Conversational Run",
+      "purpose": "Aerobic base mileage at an honest easy effort.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 2400, "paceZone": "E", "loadHint": "full sentences possible the whole way", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch"],
+      "fallbackYellow": {
+        "title": "Short Easy Run",
+        "changes": "Cut to 25 minutes, effort even easier than usual.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 1500, "paceZone": "E", "loadHint": "slower than feels necessary", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Walk and Breathe",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1800, "loadHint": "relaxed", "restSeconds": 0},
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "after the walk", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "advanced",
+      "title": "Easy Run with Strides",
+      "purpose": "Base mileage plus a touch of speed maintenance that costs nothing.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 3000, "paceZone": "E", "loadHint": "relaxed, nose-breathing effort", "restSeconds": 0},
+        {"exerciseId": "run-strides", "sets": 6, "timeSeconds": 20, "paceZone": "R", "loadHint": "smooth accelerations, walk back between", "restSeconds": 60}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch"],
+      "fallbackYellow": {
+        "title": "Easy Only",
+        "changes": "Drop the strides, cut the run to 35 minutes.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 2100, "paceZone": "E", "loadHint": "genuinely easy", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Recovery Walk",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1800, "loadHint": "easy", "restSeconds": 0},
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 420, "loadHint": "after the walk", "restSeconds": 0}
+        ]
+      }
+    }
+  ],
+  "run-long": [
+    {
+      "level": "beginner",
+      "title": "First Long Run",
+      "purpose": "Extend time on feet beyond the daily runs; endurance grows here.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-long", "sets": 1, "timeSeconds": 2700, "paceZone": "E", "loadHint": "easy effort, walk breaks fully allowed", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch", "legs-up-the-wall"],
+      "fallbackYellow": {
+        "title": "Shorter Long Run",
+        "changes": "Cut to 30 minutes at the same easy effort.",
+        "mainWork": [
+          {"exerciseId": "run-long", "sets": 1, "timeSeconds": 1800, "paceZone": "E", "loadHint": "easy, relaxed", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Long Walk Instead",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 2400, "loadHint": "pleasant route, no pace goal", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "intermediate",
+      "title": "Long Run",
+      "purpose": "The weekly endurance anchor: time on feet at easy effort.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-long", "sets": 1, "timeSeconds": 4500, "paceZone": "E", "loadHint": "start slower than feels right; fuel after 60 min", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch", "legs-up-the-wall"],
+      "fallbackYellow": {
+        "title": "Trimmed Long Run",
+        "changes": "Cut to 50 minutes, keep it strictly easy.",
+        "mainWork": [
+          {"exerciseId": "run-long", "sets": 1, "timeSeconds": 3000, "paceZone": "E", "loadHint": "strictly easy", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Walk and Restore",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 2400, "loadHint": "easy", "restSeconds": 0},
+          {"exerciseId": "foam-rolling", "sets": 1, "timeSeconds": 480, "loadHint": "legs", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "advanced",
+      "title": "Long Run with Steady Finish",
+      "purpose": "Endurance plus late-run strength: finish the last stretch at steady effort.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-long", "sets": 1, "timeSeconds": 5400, "paceZone": "E", "loadHint": "easy for the first 75 min; carry fuel", "restSeconds": 0},
+        {"exerciseId": "run-long", "sets": 1, "timeSeconds": 900, "paceZone": "M", "loadHint": "controlled steady finish, not a race", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch", "legs-up-the-wall"],
+      "fallbackYellow": {
+        "title": "Easy Long Run Only",
+        "changes": "Drop the steady finish, cut total time to 70 minutes easy.",
+        "mainWork": [
+          {"exerciseId": "run-long", "sets": 1, "timeSeconds": 4200, "paceZone": "E", "loadHint": "all easy, no finish push", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Full Restoration",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 2400, "loadHint": "easy", "restSeconds": 0},
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 600, "loadHint": "breathe slowly", "restSeconds": 0}
+        ]
+      }
+    }
+  ],
+  "run-intervals": [
+    {
+      "level": "beginner",
+      "title": "Intro Intervals",
+      "purpose": "First taste of faster running in small, safe doses.",
+      "warmup": ["ankle-rocks", "bodyweight-squat", "run-strides"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 600, "paceZone": "E", "loadHint": "gentle warm-up running", "restSeconds": 0},
+        {"exerciseId": "run-intervals", "sets": 6, "timeSeconds": 60, "paceZone": "I", "loadHint": "comfortably hard, last rep same as first", "restSeconds": 120},
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 600, "paceZone": "E", "loadHint": "easy jog home", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch"],
+      "fallbackYellow": {
+        "title": "Fewer, Gentler Reps",
+        "changes": "Four reps instead of six, effort a notch down, full recovery walks.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 600, "paceZone": "E", "loadHint": "warm-up jog", "restSeconds": 0},
+          {"exerciseId": "run-intervals", "sets": 4, "timeSeconds": 60, "paceZone": "I", "loadHint": "smooth, never straining", "restSeconds": 150}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Easy Jog or Walk",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1500, "loadHint": "no speed today, and that is the right call", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "intermediate",
+      "title": "Threshold Repeats",
+      "purpose": "Raise the sustainable pace with controlled 3 minute repeats.",
+      "warmup": ["ankle-rocks", "bodyweight-squat", "run-strides"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 900, "paceZone": "E", "loadHint": "15 min warm-up with 4 strides at the end", "restSeconds": 0},
+        {"exerciseId": "run-intervals", "sets": 5, "timeSeconds": 180, "paceZone": "T", "loadHint": "comfortably hard, repeatable", "restSeconds": 120},
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 600, "paceZone": "E", "loadHint": "cool-down jog", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch"],
+      "fallbackYellow": {
+        "title": "Reduced Repeats",
+        "changes": "Three repeats instead of five at steady rather than interval effort.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 900, "paceZone": "E", "loadHint": "warm-up", "restSeconds": 0},
+          {"exerciseId": "run-intervals", "sets": 3, "timeSeconds": 180, "paceZone": "M", "loadHint": "controlled, conversational at the edges", "restSeconds": 150}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Easy Movement Only",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 1200, "paceZone": "E", "loadHint": "very easy jog, or walk if that feels better", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "advanced",
+      "title": "VO2 Intervals",
+      "purpose": "Top-end aerobic power: 4 minute reps at a strong, even effort.",
+      "warmup": ["ankle-rocks", "bodyweight-squat", "run-strides"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 900, "paceZone": "E", "loadHint": "thorough warm-up with strides", "restSeconds": 0},
+        {"exerciseId": "run-intervals", "sets": 5, "timeSeconds": 240, "paceZone": "I", "loadHint": "hard but even; jog 3 min between reps", "restSeconds": 180},
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 600, "paceZone": "E", "loadHint": "cool-down jog", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch", "legs-up-the-wall"],
+      "fallbackYellow": {
+        "title": "Shortened Session",
+        "changes": "Three reps of 3 minutes at threshold effort instead of five of 4 at VO2.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 900, "paceZone": "E", "loadHint": "warm-up", "restSeconds": 0},
+          {"exerciseId": "run-intervals", "sets": 3, "timeSeconds": 180, "paceZone": "T", "loadHint": "strong but controlled", "restSeconds": 150}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Recovery Day Instead",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1800, "loadHint": "hard days need a ready body; today builds readiness", "restSeconds": 0},
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "wind down", "restSeconds": 0}
+        ]
+      }
+    }
+  ],
+  "run-mp": [
+    {
+      "level": "beginner",
+      "title": "Marathon Pace Intro",
+      "purpose": "First taste of goal race pace inside an easy run; rehearse the rhythm.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 900, "paceZone": "E", "loadHint": "easy warm-up, settle in", "restSeconds": 0},
+        {"exerciseId": "run-long", "sets": 1, "timeSeconds": 1800, "paceZone": "M", "loadHint": "smooth goal marathon pace, no faster", "restSeconds": 0},
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 300, "paceZone": "E", "loadHint": "easy jog to finish", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch"],
+      "fallbackYellow": {
+        "title": "Shorter Pace Effort",
+        "changes": "Cut the marathon-pace block to 15 minutes, keep it relaxed.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 600, "paceZone": "E", "loadHint": "warm-up", "restSeconds": 0},
+          {"exerciseId": "run-long", "sets": 1, "timeSeconds": 900, "paceZone": "M", "loadHint": "controlled goal pace", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Easy Jog Instead",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1500, "loadHint": "no pace goal today", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "intermediate",
+      "title": "Marathon Pace Run",
+      "purpose": "Rehearse goal pace for a real chunk: pacing, fueling, and mental grooving.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 900, "paceZone": "E", "loadHint": "easy first miles", "restSeconds": 0},
+        {"exerciseId": "run-long", "sets": 1, "timeSeconds": 3600, "paceZone": "M", "loadHint": "lock into goal marathon pace; practice fueling", "restSeconds": 0},
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 300, "paceZone": "E", "loadHint": "easy jog down", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch", "legs-up-the-wall"],
+      "fallbackYellow": {
+        "title": "Trimmed Pace Run",
+        "changes": "Cut the goal-pace block to 30 minutes.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 600, "paceZone": "E", "loadHint": "warm-up", "restSeconds": 0},
+          {"exerciseId": "run-long", "sets": 1, "timeSeconds": 1800, "paceZone": "M", "loadHint": "goal pace, honest but unforced", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Easy Run Only",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1800, "loadHint": "keep it gentle", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "advanced",
+      "title": "Long Marathon-Pace Run",
+      "purpose": "Race-specific dress rehearsal: a long block at goal pace on tired legs.",
+      "warmup": ["ankle-rocks", "bodyweight-squat"],
+      "mainWork": [
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 1200, "paceZone": "E", "loadHint": "easy build into the session", "restSeconds": 0},
+        {"exerciseId": "run-long", "sets": 1, "timeSeconds": 5400, "paceZone": "M", "loadHint": "goal marathon pace; race shoes and race fuel", "restSeconds": 0},
+        {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 600, "paceZone": "E", "loadHint": "easy jog to close", "restSeconds": 0}
+      ],
+      "cooldown": ["hamstring-stretch", "couch-stretch", "legs-up-the-wall"],
+      "fallbackYellow": {
+        "title": "Shortened Pace Run",
+        "changes": "Cut the goal-pace block to 45 minutes.",
+        "mainWork": [
+          {"exerciseId": "run-easy", "sets": 1, "timeSeconds": 900, "paceZone": "E", "loadHint": "warm-up", "restSeconds": 0},
+          {"exerciseId": "run-long", "sets": 1, "timeSeconds": 2700, "paceZone": "M", "loadHint": "goal pace, controlled", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Full Restoration",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1800, "loadHint": "easy", "restSeconds": 0},
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 420, "loadHint": "after the walk", "restSeconds": 0}
+        ]
+      }
+    }
+  ],
+  "skill": [
+    {
+      "level": "beginner",
+      "title": "Skill Foundations",
+      "purpose": "Build the hang, support, and line basics every skill sits on, while fresh.",
+      "warmup": ["wrist-prep-circuit", "shoulder-dislocates", "cat-cow"],
+      "mainWork": [
+        {"exerciseId": "dead-hang", "sets": 3, "timeSeconds": 20, "loadHint": "relaxed grip, breathe", "restSeconds": 90},
+        {"exerciseId": "scapular-pull-up", "sets": 3, "reps": 6, "loadHint": "1 s pause at the top", "restSeconds": 90},
+        {"exerciseId": "wall-plank-hold", "sets": 3, "timeSeconds": 25, "loadHint": "push the floor away", "restSeconds": 90},
+        {"exerciseId": "hollow-body-hold", "sets": 3, "timeSeconds": 20, "loadHint": "lower back glued down", "restSeconds": 60},
+        {"exerciseId": "deep-squat-hold", "sets": 2, "timeSeconds": 30, "loadHint": "relaxed, heels down", "restSeconds": 60}
+      ],
+      "cooldown": ["shoulder-dislocates", "hamstring-stretch"],
+      "fallbackYellow": {
+        "title": "Light Skill Practice",
+        "changes": "Two sets of each, shorter holds, skip the wall plank.",
+        "mainWork": [
+          {"exerciseId": "dead-hang", "sets": 2, "timeSeconds": 15, "loadHint": "easy", "restSeconds": 90},
+          {"exerciseId": "scapular-pull-up", "sets": 2, "reps": 5, "loadHint": "smooth", "restSeconds": 90},
+          {"exerciseId": "hollow-body-hold", "sets": 2, "timeSeconds": 15, "loadHint": "quality only", "restSeconds": 60}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Mobility Only",
+        "mainWork": [
+          {"exerciseId": "wrist-prep-circuit", "sets": 1, "timeSeconds": 300, "loadHint": "gentle", "restSeconds": 0},
+          {"exerciseId": "cat-cow", "sets": 2, "reps": 8, "loadHint": "with the breath", "restSeconds": 30},
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1200, "loadHint": "relaxed", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "intermediate",
+      "title": "Skill Practice Block",
+      "purpose": "Focused practice on the current tree nodes: balance and holds first, strength drills after.",
+      "warmup": ["wrist-prep-circuit", "shoulder-dislocates", "scapular-pull-up", "cat-cow"],
+      "mainWork": [
+        {"exerciseId": "wall-handstand-hold", "sets": 4, "timeSeconds": 30, "loadHint": "chest to wall, tight line", "restSeconds": 120},
+        {"exerciseId": "tuck-front-lever", "sets": 4, "timeSeconds": 10, "loadHint": "flat tabletop back", "restSeconds": 120},
+        {"exerciseId": "tuck-l-sit", "sets": 4, "timeSeconds": 12, "loadHint": "knees high, shoulders down", "restSeconds": 90},
+        {"exerciseId": "pull-up", "sets": 3, "reps": 5, "loadHint": "strict, 2 in reserve", "restSeconds": 120}
+      ],
+      "cooldown": ["shoulder-dislocates", "couch-stretch"],
+      "fallbackYellow": {
+        "title": "Half-dose Skill Work",
+        "changes": "Two sets per drill, drop the pull-ups, stop at the first quality dip.",
+        "mainWork": [
+          {"exerciseId": "wall-handstand-hold", "sets": 2, "timeSeconds": 25, "loadHint": "quality line only", "restSeconds": 120},
+          {"exerciseId": "tuck-front-lever", "sets": 2, "timeSeconds": 8, "loadHint": "crisp shape", "restSeconds": 120},
+          {"exerciseId": "tuck-l-sit", "sets": 2, "timeSeconds": 10, "loadHint": "clean holds", "restSeconds": 90}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Restore and Reset",
+        "mainWork": [
+          {"exerciseId": "wrist-prep-circuit", "sets": 1, "timeSeconds": 300, "loadHint": "easy circles and rocks", "restSeconds": 0},
+          {"exerciseId": "shoulder-dislocates", "sets": 3, "reps": 8, "loadHint": "wide grip, slow", "restSeconds": 60},
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 420, "loadHint": "unwind", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "advanced",
+      "title": "Advanced Skill Session",
+      "purpose": "High-quality attempts on the hardest current skills, then strength that feeds them.",
+      "warmup": ["wrist-prep-circuit", "shoulder-dislocates", "wall-handstand-hold", "scapular-pull-up"],
+      "mainWork": [
+        {"exerciseId": "freestanding-handstand-hold", "sets": 6, "timeSeconds": 15, "loadHint": "accumulate balance time, stop when quality drops", "restSeconds": 120},
+        {"exerciseId": "advanced-tuck-front-lever", "sets": 5, "timeSeconds": 8, "loadHint": "hips level with shoulders", "restSeconds": 150},
+        {"exerciseId": "straight-bar-dip", "sets": 4, "reps": 6, "loadHint": "full range, lean forward", "restSeconds": 120},
+        {"exerciseId": "chest-to-bar-pull-up", "sets": 4, "reps": 4, "loadHint": "sternum to bar", "restSeconds": 150},
+        {"exerciseId": "l-sit-hold", "sets": 4, "timeSeconds": 10, "loadHint": "straight legs, toes pointed", "restSeconds": 90}
+      ],
+      "cooldown": ["shoulder-dislocates", "couch-stretch", "hamstring-stretch"],
+      "fallbackYellow": {
+        "title": "Technique Maintenance",
+        "changes": "Keep the balance and one hold drill at half volume, drop all strength work.",
+        "mainWork": [
+          {"exerciseId": "freestanding-handstand-hold", "sets": 3, "timeSeconds": 10, "loadHint": "easy attempts, no fighting", "restSeconds": 120},
+          {"exerciseId": "tuck-front-lever", "sets": 3, "timeSeconds": 10, "loadHint": "step down a progression today", "restSeconds": 120}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Joint Care Day",
+        "mainWork": [
+          {"exerciseId": "wrist-prep-circuit", "sets": 1, "timeSeconds": 300, "loadHint": "thorough and gentle", "restSeconds": 0},
+          {"exerciseId": "band-pull-apart", "sets": 3, "reps": 15, "loadHint": "light band", "restSeconds": 60},
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1500, "loadHint": "relaxed", "restSeconds": 0}
+        ]
+      }
+    }
+  ],
+  "mobility": [
+    {
+      "level": "beginner",
+      "title": "Basic Mobility Flow",
+      "purpose": "Open the hips, ankles, and shoulders with simple daily-friendly moves.",
+      "warmup": ["easy-walk"],
+      "mainWork": [
+        {"exerciseId": "cat-cow", "sets": 2, "reps": 8, "loadHint": "slow, with the breath", "restSeconds": 30},
+        {"exerciseId": "deep-squat-hold", "sets": 3, "timeSeconds": 30, "loadHint": "hold support if needed", "restSeconds": 60},
+        {"exerciseId": "couch-stretch", "sets": 2, "timeSeconds": 60, "loadHint": "per side, glute squeezed", "restSeconds": 30},
+        {"exerciseId": "hamstring-stretch", "sets": 2, "timeSeconds": 45, "loadHint": "per side, flat back", "restSeconds": 30},
+        {"exerciseId": "shoulder-dislocates", "sets": 2, "reps": 8, "loadHint": "wide grip", "restSeconds": 30}
+      ],
+      "cooldown": ["box-breathing"],
+      "fallbackYellow": {
+        "title": "Short Flow",
+        "changes": "One set of each, total about 10 minutes.",
+        "mainWork": [
+          {"exerciseId": "cat-cow", "sets": 1, "reps": 8, "loadHint": "gentle", "restSeconds": 30},
+          {"exerciseId": "deep-squat-hold", "sets": 2, "timeSeconds": 30, "loadHint": "relaxed", "restSeconds": 60},
+          {"exerciseId": "couch-stretch", "sets": 1, "timeSeconds": 45, "loadHint": "per side", "restSeconds": 30}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Breathe and Unwind",
+        "mainWork": [
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 480, "loadHint": "settle in", "restSeconds": 0},
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "4-4-4-4", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "intermediate",
+      "title": "Targeted Mobility",
+      "purpose": "Work the ranges training actually needs: ankles for squats, shoulders for overhead, hips for running.",
+      "warmup": ["easy-walk", "cat-cow"],
+      "mainWork": [
+        {"exerciseId": "ankle-rocks", "sets": 2, "reps": 10, "loadHint": "per side, knee over toes", "restSeconds": 30},
+        {"exerciseId": "deep-squat-hold", "sets": 3, "timeSeconds": 40, "loadHint": "hands-free if possible", "restSeconds": 60},
+        {"exerciseId": "couch-stretch", "sets": 2, "timeSeconds": 90, "loadHint": "per side, breathe into it", "restSeconds": 30},
+        {"exerciseId": "shoulder-dislocates", "sets": 3, "reps": 8, "loadHint": "narrow the grip slightly", "restSeconds": 30},
+        {"exerciseId": "wrist-prep-circuit", "sets": 1, "timeSeconds": 300, "loadHint": "all positions", "restSeconds": 0}
+      ],
+      "cooldown": ["box-breathing"],
+      "fallbackYellow": {
+        "title": "Essentials Only",
+        "changes": "Keep the squat hold, couch stretch, and dislocates at one round each.",
+        "mainWork": [
+          {"exerciseId": "deep-squat-hold", "sets": 2, "timeSeconds": 30, "loadHint": "relaxed", "restSeconds": 60},
+          {"exerciseId": "couch-stretch", "sets": 1, "timeSeconds": 60, "loadHint": "per side", "restSeconds": 30},
+          {"exerciseId": "shoulder-dislocates", "sets": 2, "reps": 8, "loadHint": "comfortable grip", "restSeconds": 30}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Gentle Reset",
+        "mainWork": [
+          {"exerciseId": "cat-cow", "sets": 2, "reps": 8, "loadHint": "slow", "restSeconds": 30},
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 480, "loadHint": "relax fully", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "advanced",
+      "title": "Deep Mobility Session",
+      "purpose": "Longer holds and fuller ranges to support skill work and heavy lifting.",
+      "warmup": ["easy-walk", "cat-cow", "wrist-prep-circuit"],
+      "mainWork": [
+        {"exerciseId": "deep-squat-hold", "sets": 4, "timeSeconds": 60, "loadHint": "explore narrow and wide stances", "restSeconds": 60},
+        {"exerciseId": "couch-stretch", "sets": 2, "timeSeconds": 120, "loadHint": "per side, torso tall", "restSeconds": 45},
+        {"exerciseId": "shoulder-dislocates", "sets": 4, "reps": 8, "loadHint": "narrowest pain-free grip", "restSeconds": 45},
+        {"exerciseId": "german-hang", "sets": 2, "timeSeconds": 20, "loadHint": "only if trained for it; otherwise more dislocates", "restSeconds": 90},
+        {"exerciseId": "hamstring-stretch", "sets": 2, "timeSeconds": 90, "loadHint": "per side", "restSeconds": 30}
+      ],
+      "cooldown": ["box-breathing", "legs-up-the-wall"],
+      "fallbackYellow": {
+        "title": "Standard Flow",
+        "changes": "Halve the hold times, skip the german hang.",
+        "mainWork": [
+          {"exerciseId": "deep-squat-hold", "sets": 2, "timeSeconds": 40, "loadHint": "comfortable", "restSeconds": 60},
+          {"exerciseId": "couch-stretch", "sets": 1, "timeSeconds": 60, "loadHint": "per side", "restSeconds": 30},
+          {"exerciseId": "shoulder-dislocates", "sets": 2, "reps": 8, "loadHint": "easy grip width", "restSeconds": 30}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Rest and Breathe",
+        "mainWork": [
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 600, "loadHint": "let the day go", "restSeconds": 0},
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "long exhales", "restSeconds": 0}
+        ]
+      }
+    }
+  ],
+  "recovery": [
+    {
+      "level": "beginner",
+      "title": "Active Recovery",
+      "purpose": "Move blood, calm the system, and bank readiness for the next hard day.",
+      "warmup": [],
+      "mainWork": [
+        {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1500, "loadHint": "relaxed pace, outside if possible", "restSeconds": 0},
+        {"exerciseId": "cat-cow", "sets": 2, "reps": 8, "loadHint": "slow", "restSeconds": 30},
+        {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "4-4-4-4", "restSeconds": 0}
+      ],
+      "cooldown": [],
+      "fallbackYellow": {
+        "title": "Shorter Recovery",
+        "changes": "A 15 minute walk and 3 minutes of breathing is plenty today.",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 900, "loadHint": "gentle", "restSeconds": 0},
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 180, "loadHint": "settle down", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Full Rest",
+        "mainWork": [
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "in bed or on the couch counts", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "intermediate",
+      "title": "Recovery Circuit",
+      "purpose": "A fuller restoration menu: walk, roll, stretch, breathe.",
+      "warmup": [],
+      "mainWork": [
+        {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1800, "loadHint": "easy, unhurried", "restSeconds": 0},
+        {"exerciseId": "foam-rolling", "sets": 1, "timeSeconds": 480, "loadHint": "legs and upper back, slow passes", "restSeconds": 0},
+        {"exerciseId": "deep-squat-hold", "sets": 2, "timeSeconds": 30, "loadHint": "relaxed", "restSeconds": 60},
+        {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 420, "loadHint": "breathe slowly", "restSeconds": 0}
+      ],
+      "cooldown": [],
+      "fallbackYellow": {
+        "title": "Walk and Legs Up",
+        "changes": "Just the walk and legs-up-the-wall, skip the rest.",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1200, "loadHint": "easy", "restSeconds": 0},
+          {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 420, "loadHint": "relax", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Breathe Only",
+        "mainWork": [
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "rest is training today", "restSeconds": 0}
+        ]
+      }
+    },
+    {
+      "level": "advanced",
+      "title": "Structured Recovery Day",
+      "purpose": "Deliberate recovery that respects how hard the training week is.",
+      "warmup": [],
+      "mainWork": [
+        {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 2400, "loadHint": "40 min easy, no pace watching", "restSeconds": 0},
+        {"exerciseId": "foam-rolling", "sets": 1, "timeSeconds": 600, "loadHint": "full body, slow", "restSeconds": 0},
+        {"exerciseId": "couch-stretch", "sets": 1, "timeSeconds": 90, "loadHint": "per side", "restSeconds": 30},
+        {"exerciseId": "legs-up-the-wall", "sets": 1, "timeSeconds": 600, "loadHint": "phone away", "restSeconds": 0},
+        {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "long exhales", "restSeconds": 0}
+      ],
+      "cooldown": [],
+      "fallbackYellow": {
+        "title": "Core Recovery Only",
+        "changes": "Walk plus breathing; skip the rolling and stretching.",
+        "mainWork": [
+          {"exerciseId": "easy-walk", "sets": 1, "timeSeconds": 1500, "loadHint": "easy", "restSeconds": 0},
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "wind down", "restSeconds": 0}
+        ]
+      },
+      "fallbackRed": {
+        "title": "Complete Rest",
+        "mainWork": [
+          {"exerciseId": "box-breathing", "sets": 1, "timeSeconds": 300, "loadHint": "doing nothing else today is the plan working, not failing", "restSeconds": 0}
+        ]
+      }
+    }
+  ]
+}

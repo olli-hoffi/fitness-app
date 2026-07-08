@@ -1,0 +1,176 @@
+/* Manrope stands in for Axiforma (commercial); swap the @font-face src to Axiforma files to match the brand exactly. */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Type scale: one ramp the whole app draws from. */
+  --text-display: 2rem;
+  --text-display--line-height: 2.25rem;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 700;
+  --text-title: 1.375rem;
+  --text-title--line-height: 1.75rem;
+  --text-title--letter-spacing: -0.015em;
+  --text-title--font-weight: 700;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.4rem;
+  --text-body--letter-spacing: -0.005em;
+  --text-label: 0.75rem;
+  --text-label--line-height: 1rem;
+  --text-label--letter-spacing: 0.04em;
+  --text-label--font-weight: 600;
+  --text-data: 1.75rem;
+  --text-data--line-height: 1.9rem;
+  --text-data--letter-spacing: -0.01em;
+  --text-data--font-weight: 700;
+
+  /* Background + surfaces (from the brand sheet) */
+  --color-bg: #021b1a; /* Rich Black */
+  --color-bg-top: #03211e;
+  --color-bg-bottom: #02110f;
+  --color-surface: #032221; /* Dark Green */
+  --color-surface-2: #06302b; /* Pine, deeper raised surface */
+  --color-edge: #03624c; /* Bangladesh Green, accent edge */
+
+  /* Text */
+  --color-text: #f1f7f6; /* Anti-Flash White */
+  --color-neutral: #aacbc4; /* Pistachio, secondary text */
+  --color-muted: #8fb3aa; /* desaturated green-grey */
+  --color-stone: #707d7d;
+
+  /* Primary accent + gradient partner */
+  --color-accent: #00df81; /* Caribbean Green */
+  --color-accent-2: #2cc295; /* Mountain Meadow */
+
+  /* Secondary greens */
+  --color-pine: #06302b;
+  --color-basil: #0b453a;
+  --color-forest: #095544;
+  --color-frog: #17876d;
+  --color-mint: #2fa98c;
+
+  /* Readiness states stay semantically distinct */
+  --color-green: #00df81; /* Caribbean Green */
+  --color-yellow: #facc15;
+  --color-red: #f87171;
+
+  /* Radii + shadow rhythm */
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.75rem;
+  --radius-pill: 9999px;
+
+  /* Motion: one soft ease, two durations. */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+}
+
+/* Accessibility + battery: honour the OS reduce-motion setting everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  /* Subtle top-to-bottom dark-green gradient, not flat black. */
+  background: linear-gradient(
+    180deg,
+    var(--color-bg-top) 0%,
+    var(--color-bg) 45%,
+    var(--color-bg-bottom) 100%
+  );
+  background-attachment: fixed;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Glassmorphic surface primitive: translucent dark-green, soft blur, thin
+   light border, generous radius. Utility classes compose on top of it. */
+@utility glass {
+  background: color-mix(in srgb, var(--color-surface) 72%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent-2) 18%, transparent);
+  backdrop-filter: blur(16px) saturate(1.1);
+  -webkit-backdrop-filter: blur(16px) saturate(1.1);
+  box-shadow: 0 8px 30px -12px rgba(0, 0, 0, 0.55);
+}
+
+/* Raised glass with a touch more presence for hero panels. */
+@utility glass-raised {
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--color-surface-2) 82%, transparent) 0%,
+    color-mix(in srgb, var(--color-surface) 78%, transparent) 100%
+  );
+  border: 1px solid color-mix(in srgb, var(--color-accent) 22%, transparent);
+  backdrop-filter: blur(20px) saturate(1.15);
+  -webkit-backdrop-filter: blur(20px) saturate(1.15);
+  box-shadow: 0 16px 44px -18px rgba(0, 0, 0, 0.6);
+}
+
+/* Accent glow used behind hero stats and on primary actions. */
+@utility accent-glow {
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-accent) 30%, transparent),
+    0 12px 40px -8px color-mix(in srgb, var(--color-accent) 35%, transparent);
+}
+
+/* Tabular figures so numbers do not jitter as they change. */
+@utility num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Motion helpers pairing a duration with the shared ease. */
+@utility motion-fast {
+  transition-timing-function: var(--ease-soft);
+  transition-duration: var(--dur-fast);
+}
+@utility motion-base {
+  transition-timing-function: var(--ease-soft);
+  transition-duration: var(--dur-base);
+}
+
+/* Glass depth as a system. glass-0 is flat and cheap (dense lists, no blur);
+   glass-1 equals the existing `glass`; glass-2 equals `glass-raised`. The old
+   names stay valid so existing callers keep working. */
+@utility glass-0 {
+  background: color-mix(in srgb, var(--color-surface) 55%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent-2) 10%, transparent);
+}
+@utility glass-1 {
+  background: color-mix(in srgb, var(--color-surface) 72%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent-2) 18%, transparent);
+  backdrop-filter: blur(16px) saturate(1.1);
+  -webkit-backdrop-filter: blur(16px) saturate(1.1);
+  box-shadow: 0 8px 30px -12px rgba(0, 0, 0, 0.55);
+}
+@utility glass-2 {
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--color-surface-2) 82%, transparent) 0%,
+    color-mix(in srgb, var(--color-surface) 78%, transparent) 100%
+  );
+  border: 1px solid color-mix(in srgb, var(--color-accent) 22%, transparent);
+  backdrop-filter: blur(20px) saturate(1.15);
+  -webkit-backdrop-filter: blur(20px) saturate(1.15);
+  box-shadow: 0 16px 44px -18px rgba(0, 0, 0, 0.6);
+}

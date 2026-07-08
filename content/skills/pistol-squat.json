@@ -1,0 +1,72 @@
+{
+  "skillId": "pistol-squat",
+  "name": "Pistol Squat",
+  "jointLoad": ["knee", "ankle", "hip"],
+  "nodes": [
+    {
+      "id": "ps-1-depth-and-ankles",
+      "name": "Squat Depth and Ankle Range",
+      "prerequisites": [],
+      "entryCriterion": {"metric": "reps", "value": 10, "exerciseId": "bodyweight-squat"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 60, "exerciseId": "deep-squat-hold"},
+      "drills": {
+        "regression": {"exerciseId": "ankle-rocks", "dosage": "2 x 10 rocks per side before every leg session"},
+        "current": {"exerciseId": "deep-squat-hold", "dosage": "accumulate 2 min per day in 20-40 s sits, heels down"},
+        "progression": {"exerciseId": "bodyweight-squat", "dosage": "3 x 15 full-depth reps with a 2 s pause at the bottom"}
+      },
+      "stopConditions": ["Knee pain (not stretch discomfort) at depth", "Heels refusing to stay down even with a wide stance: keep working ankle range before loading", "Pinching at the front of the hip in the bottom"]
+    },
+    {
+      "id": "ps-2-single-leg-base",
+      "name": "Single-leg Strength Base",
+      "prerequisites": ["ps-1-depth-and-ankles"],
+      "entryCriterion": {"metric": "reps", "value": 8, "exerciseId": "reverse-lunge"},
+      "exitCriterion": {"metric": "reps", "value": 8, "exerciseId": "box-pistol-squat"},
+      "drills": {
+        "regression": {"exerciseId": "reverse-lunge", "dosage": "3 x 10-12 per side, controlled tempo, rest 90 s"},
+        "current": {"exerciseId": "box-pistol-squat", "dosage": "3-4 x 5-8 per side to a knee-height box, light touch, rest 2 min"},
+        "progression": {"exerciseId": "assisted-pistol-squat", "dosage": "2 x 3-5 per side holding rings or a doorframe"}
+      },
+      "stopConditions": ["Knee caving inward on the stand", "Plopping onto the box instead of touching down: raise the box", "Knee pain along the kneecap that builds across sets"]
+    },
+    {
+      "id": "ps-3-assisted-pistol",
+      "name": "Assisted Pistols",
+      "prerequisites": ["ps-2-single-leg-base"],
+      "entryCriterion": {"metric": "reps", "value": 5, "exerciseId": "box-pistol-squat"},
+      "exitCriterion": {"metric": "reps", "value": 5, "exerciseId": "assisted-pistol-squat"},
+      "drills": {
+        "regression": {"exerciseId": "box-pistol-squat", "dosage": "3 x 8 per side to a lower box each week"},
+        "current": {"exerciseId": "assisted-pistol-squat", "dosage": "4 x 4-6 per side, using the arms as little as possible, rest 2 min"},
+        "progression": {"exerciseId": "pistol-squat", "dosage": "2-3 single attempts per side when fresh"}
+      },
+      "stopConditions": ["Hauling up by the arms every rep: assistance is too little or fatigue too high", "Sharp knee pain at the deepest point", "Free-leg heel slamming down repeatedly: balance system needs easier work"]
+    },
+    {
+      "id": "ps-4-first-pistol",
+      "name": "First Free Pistol",
+      "prerequisites": ["ps-3-assisted-pistol"],
+      "entryCriterion": {"metric": "reps", "value": 5, "exerciseId": "assisted-pistol-squat"},
+      "exitCriterion": {"metric": "reps", "value": 3, "exerciseId": "pistol-squat"},
+      "drills": {
+        "regression": {"exerciseId": "assisted-pistol-squat", "dosage": "3 x 5 per side with fingertip assist only"},
+        "current": {"exerciseId": "pistol-squat", "dosage": "4-6 singles per side, full rest between attempts, quality only"},
+        "progression": {"exerciseId": "pistol-squat", "dosage": "2 x 2-3 per side with a 3 s descent"}
+      },
+      "stopConditions": ["Knee twisting inward on the way up", "Dropping into the bottom with no control", "Ankle or knee pain that lasts after the session"]
+    },
+    {
+      "id": "ps-5-clean-pistols",
+      "name": "Clean Repeatable Pistols",
+      "prerequisites": ["ps-4-first-pistol"],
+      "entryCriterion": {"metric": "reps", "value": 3, "exerciseId": "pistol-squat"},
+      "exitCriterion": {"metric": "reps", "value": 8, "exerciseId": "pistol-squat"},
+      "drills": {
+        "regression": {"exerciseId": "assisted-pistol-squat", "dosage": "2 x 6 per side as back-off volume"},
+        "current": {"exerciseId": "pistol-squat", "dosage": "3-4 x 3-6 per side, 1-2 reps in reserve, rest 2 min"},
+        "progression": {"exerciseId": "weighted-pistol-squat", "dosage": "3 x 3-5 per side with 4-8 kg at the chest"}
+      },
+      "stopConditions": ["Reps turning into a drop-and-bounce as fatigue rises", "Kneecap-line pain that builds over a week: reduce volume by half", "Left-right rep gap growing instead of shrinking: bias sets toward the weaker side, stop pushing the stronger one"]
+    }
+  ]
+}

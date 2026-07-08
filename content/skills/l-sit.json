@@ -1,0 +1,59 @@
+{
+  "skillId": "l-sit",
+  "name": "L-sit",
+  "jointLoad": ["wrist", "shoulder", "hip"],
+  "nodes": [
+    {
+      "id": "ls-1-support-and-compression",
+      "name": "Support Hold and Compression",
+      "prerequisites": [],
+      "entryCriterion": {"metric": "holdSeconds", "value": 10, "exerciseId": "parallettes-support-hold"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 30, "exerciseId": "parallettes-support-hold"},
+      "drills": {
+        "regression": {"exerciseId": "plank", "dosage": "3 x 30-45 s plus 3 x 10 s support holds"},
+        "current": {"exerciseId": "parallettes-support-hold", "dosage": "4 x 15-25 s, elbows locked, shoulders pressed down, rest 90 s"},
+        "progression": {"exerciseId": "seated-compression-lift", "dosage": "3 x 8 lifts with a 3 s hold each"}
+      },
+      "stopConditions": ["Wrist pain beyond mild stretch: check parallette grip and warm up the wrists", "Shoulders shrugging to the ears and refusing to depress", "Elbows unable to stay locked: hold is over"]
+    },
+    {
+      "id": "ls-2-tuck-l-sit",
+      "name": "Tuck L-sit",
+      "prerequisites": ["ls-1-support-and-compression"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 30, "exerciseId": "parallettes-support-hold"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 20, "exerciseId": "tuck-l-sit"},
+      "drills": {
+        "regression": {"exerciseId": "parallettes-support-hold", "dosage": "3 x 30 s, calm breathing throughout"},
+        "current": {"exerciseId": "tuck-l-sit", "dosage": "5 x 8-15 s, knees high to the chest, rest 90 s, 3 sessions per week"},
+        "progression": {"exerciseId": "one-leg-l-sit", "dosage": "2 x 5-8 s per side"}
+      },
+      "stopConditions": ["Feet dragging the floor every hold: back to support holds plus compression work", "Sharp wrist pain", "Hip flexor cramping that stops the set: normal at first in small doses, stop the session if it repeats every set"]
+    },
+    {
+      "id": "ls-3-one-leg-l-sit",
+      "name": "One-leg L-sit",
+      "prerequisites": ["ls-2-tuck-l-sit"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 20, "exerciseId": "tuck-l-sit"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 15, "exerciseId": "one-leg-l-sit"},
+      "drills": {
+        "regression": {"exerciseId": "tuck-l-sit", "dosage": "4 x 15-20 s for volume"},
+        "current": {"exerciseId": "one-leg-l-sit", "dosage": "4-6 x 8-12 s per side, alternating, rest 90 s"},
+        "progression": {"exerciseId": "l-sit-hold", "dosage": "3 x 3-5 s full attempts when fresh"}
+      },
+      "stopConditions": ["Extended leg bending or sinking every hold", "Wrist or shoulder pain building through the session", "Quality gone after 6 work sets: stop, frequency beats marathon sessions"]
+    },
+    {
+      "id": "ls-4-full-l-sit",
+      "name": "Full L-sit",
+      "prerequisites": ["ls-3-one-leg-l-sit"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 5, "exerciseId": "l-sit-hold"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 15, "exerciseId": "l-sit-hold"},
+      "drills": {
+        "regression": {"exerciseId": "one-leg-l-sit", "dosage": "4 x 12 s per side"},
+        "current": {"exerciseId": "l-sit-hold", "dosage": "accumulate 60 s per session in 5-15 s holds, rest 90 s, 3-4 sessions per week"},
+        "progression": {"exerciseId": "hanging-leg-raise", "dosage": "3 x 8 slow toes-to-bar to build compression beyond the L"}
+      },
+      "stopConditions": ["Knees bending past the first few seconds: end the hold, count only straight-leg time", "Wrist pain that changes hand position", "Hip flexor strain sensation rather than working burn"]
+    }
+  ]
+}

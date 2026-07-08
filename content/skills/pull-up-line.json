@@ -1,0 +1,72 @@
+{
+  "skillId": "pull-up-line",
+  "name": "Pull-up Line",
+  "jointLoad": ["shoulder", "elbow", "wrist"],
+  "nodes": [
+    {
+      "id": "pul-1-hang-and-scap",
+      "name": "Hang and Scapular Control",
+      "prerequisites": [],
+      "entryCriterion": {"metric": "holdSeconds", "value": 10, "exerciseId": "dead-hang"},
+      "exitCriterion": {"metric": "reps", "value": 8, "exerciseId": "scapular-pull-up"},
+      "drills": {
+        "regression": {"exerciseId": "dead-hang", "dosage": "3 x 20-30 s hang, rest 60-90 s, 3 sessions per week"},
+        "current": {"exerciseId": "scapular-pull-up", "dosage": "3 x 5-8 with a 1 s pause at the top, rest 90 s"},
+        "progression": {"exerciseId": "negative-pull-up", "dosage": "2 x 2 slow 3 s negatives at the end of the session"}
+      },
+      "stopConditions": ["Sharp pain at the front or top of the shoulder while hanging", "Numbness or tingling in the hands that does not clear within a set", "Shoulders unable to stay engaged: shrugging fully into the ears under load"]
+    },
+    {
+      "id": "pul-2-rows-and-negatives",
+      "name": "Rows and Negatives",
+      "prerequisites": ["pul-1-hang-and-scap"],
+      "entryCriterion": {"metric": "reps", "value": 8, "exerciseId": "ring-row"},
+      "exitCriterion": {"metric": "reps", "value": 5, "exerciseId": "negative-pull-up"},
+      "drills": {
+        "regression": {"exerciseId": "ring-row", "dosage": "3 x 8-12 at a body angle that makes rep 10 hard, rest 90 s"},
+        "current": {"exerciseId": "negative-pull-up", "dosage": "4 x 2-3 negatives, 3-5 s down to a full dead hang, rest 2 min"},
+        "progression": {"exerciseId": "banded-pull-up", "dosage": "3 x 3-5 with the lightest workable band"}
+      },
+      "stopConditions": ["Inner-elbow ache during or the morning after negatives: cut volume in half for a week", "Descent faster than 2 s: strength is not there yet, go back to rows", "Sharp shoulder pain at the bottom of the negative"]
+    },
+    {
+      "id": "pul-3-first-pull-up",
+      "name": "First Pull-up",
+      "prerequisites": ["pul-2-rows-and-negatives"],
+      "entryCriterion": {"metric": "reps", "value": 6, "exerciseId": "banded-pull-up"},
+      "exitCriterion": {"metric": "reps", "value": 3, "exerciseId": "pull-up"},
+      "drills": {
+        "regression": {"exerciseId": "banded-pull-up", "dosage": "4 x 4-6 with a thin band, full range, rest 2 min"},
+        "current": {"exerciseId": "pull-up", "dosage": "5-8 singles spread through the session or the day, always fresh, rest 2-3 min"},
+        "progression": {"exerciseId": "chin-up", "dosage": "3 x 2-3 to build volume in the easier grip"}
+      },
+      "stopConditions": ["Form breaking into a kip to finish reps", "Inner-elbow or forearm pain that builds set to set", "Grinding a single longer than about 5 s: stop the set, quality singles only"]
+    },
+    {
+      "id": "pul-4-solid-pull-ups",
+      "name": "Solid Pull-ups",
+      "prerequisites": ["pul-3-first-pull-up"],
+      "entryCriterion": {"metric": "reps", "value": 3, "exerciseId": "pull-up"},
+      "exitCriterion": {"metric": "reps", "value": 8, "exerciseId": "pull-up"},
+      "drills": {
+        "regression": {"exerciseId": "banded-pull-up", "dosage": "2 x 6-8 back-off sets after the main work"},
+        "current": {"exerciseId": "pull-up", "dosage": "4 x 3-6 strict, 2 reps in reserve on every set, rest 2-3 min, 2-3 sessions per week"},
+        "progression": {"exerciseId": "chest-to-bar-pull-up", "dosage": "3 x 2-3 pulling as high as possible"}
+      },
+      "stopConditions": ["Range shrinking: chin barely clearing while arms stop extending at the bottom", "Elbow or shoulder pain lasting into the next day", "More than 2 grinder reps in a set: end the set"]
+    },
+    {
+      "id": "pul-5-weighted-and-chest-to-bar",
+      "name": "Weighted and Chest-to-bar",
+      "prerequisites": ["pul-4-solid-pull-ups"],
+      "entryCriterion": {"metric": "reps", "value": 8, "exerciseId": "pull-up"},
+      "exitCriterion": {"metric": "reps", "value": 5, "exerciseId": "chest-to-bar-pull-up"},
+      "drills": {
+        "regression": {"exerciseId": "pull-up", "dosage": "4 x 6-8 strict bodyweight, rest 2 min"},
+        "current": {"exerciseId": "chest-to-bar-pull-up", "dosage": "4 x 3-5 touching the sternum, rest 2-3 min"},
+        "progression": {"exerciseId": "weighted-pull-up", "dosage": "3 x 3-5 with 2.5-7.5 kg, add 2.5 kg when all sets are clean"}
+      },
+      "stopConditions": ["Contact point sliding down from sternum toward chin as sets go on", "Elbow ache under added load: drop the weight for 2 weeks", "Shoulder pinching at the top of the high pull"]
+    }
+  ]
+}

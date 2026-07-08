@@ -1,0 +1,72 @@
+{
+  "skillId": "front-lever",
+  "name": "Front Lever",
+  "jointLoad": ["shoulder", "elbow"],
+  "nodes": [
+    {
+      "id": "fl-1-hanging-basics",
+      "name": "Hanging and Compression Basics",
+      "prerequisites": ["pul-1-hang-and-scap"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 20, "exerciseId": "dead-hang"},
+      "exitCriterion": {"metric": "reps", "value": 10, "exerciseId": "hanging-knee-raise"},
+      "drills": {
+        "regression": {"exerciseId": "dead-hang", "dosage": "3 x 30 s with active shoulder pulls at the end of each hang"},
+        "current": {"exerciseId": "hanging-knee-raise", "dosage": "3 x 8-12 slow, with the pelvic curl at the top, rest 90 s"},
+        "progression": {"exerciseId": "hanging-leg-raise", "dosage": "2 x 5-8 to hip height with straight legs"}
+      },
+      "stopConditions": ["Swinging taking over the reps", "Shoulder pain while hanging under load", "Lower back discomfort during leg lowering"]
+    },
+    {
+      "id": "fl-2-hollow-and-tuck",
+      "name": "Hollow Body and Tuck Lever",
+      "prerequisites": ["fl-1-hanging-basics"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 30, "exerciseId": "hollow-body-hold"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 15, "exerciseId": "tuck-front-lever"},
+      "drills": {
+        "regression": {"exerciseId": "hollow-body-hold", "dosage": "4 x 20-30 s, lower back glued to the floor, rest 60 s"},
+        "current": {"exerciseId": "tuck-front-lever", "dosage": "5 x 8-12 s with a flat tabletop back, rest 2 min, 2-3 sessions per week"},
+        "progression": {"exerciseId": "advanced-tuck-front-lever", "dosage": "2 x 5 s opening the hip angle slightly"}
+      },
+      "stopConditions": ["Back rounding into a ball instead of holding flat: the hold does not count, rest and reset", "Elbow pain from bent-arm compensation", "Shoulder blades unable to stay depressed"]
+    },
+    {
+      "id": "fl-3-advanced-tuck",
+      "name": "Advanced Tuck",
+      "prerequisites": ["fl-2-hollow-and-tuck", "pul-4-solid-pull-ups"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 15, "exerciseId": "tuck-front-lever"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 10, "exerciseId": "advanced-tuck-front-lever"},
+      "drills": {
+        "regression": {"exerciseId": "tuck-front-lever", "dosage": "4 x 12-15 s as a solid volume base"},
+        "current": {"exerciseId": "advanced-tuck-front-lever", "dosage": "5 x 6-10 s, knees at 90 degrees, hips level with shoulders, rest 2-3 min"},
+        "progression": {"exerciseId": "tuck-front-lever-row", "dosage": "3 x 3-5 rows keeping the body horizontal"}
+      },
+      "stopConditions": ["Hips sinking below the shoulder line and staying there", "Elbow (inner or outer) ache after sessions: straight-arm work is elbow-hungry, cut volume", "Total hold time collapsing mid session: stop, more is not better here"]
+    },
+    {
+      "id": "fl-4-one-leg",
+      "name": "One-leg Front Lever",
+      "prerequisites": ["fl-3-advanced-tuck"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 10, "exerciseId": "advanced-tuck-front-lever"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 8, "exerciseId": "one-leg-front-lever"},
+      "drills": {
+        "regression": {"exerciseId": "advanced-tuck-front-lever", "dosage": "4 x 10 s, quality line, rest 2 min"},
+        "current": {"exerciseId": "one-leg-front-lever", "dosage": "4-6 x 5-8 s per side, alternate the extended leg, rest 2-3 min"},
+        "progression": {"exerciseId": "straddle-front-lever", "dosage": "2-3 x 3-5 s attempts when fresh"}
+      },
+      "stopConditions": ["Twisting toward the tucked side", "Extended leg visibly below the hip line for the whole hold", "Elbow or shoulder pain that lingers after the session"]
+    },
+    {
+      "id": "fl-5-straddle-to-full",
+      "name": "Straddle to Full Lever",
+      "prerequisites": ["fl-4-one-leg"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 8, "exerciseId": "one-leg-front-lever"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 5, "exerciseId": "front-lever-hold"},
+      "drills": {
+        "regression": {"exerciseId": "one-leg-front-lever", "dosage": "4 x 8 s per side for volume on easier leverage"},
+        "current": {"exerciseId": "straddle-front-lever", "dosage": "5 x 5-8 s, narrowing the straddle over weeks, rest 3 min"},
+        "progression": {"exerciseId": "front-lever-hold", "dosage": "3 x 3-5 s full lever attempts at the start of the session, fresh only"}
+      },
+      "stopConditions": ["Hips piking to fake the line: film a set, believe the video", "Persistent elbow tendon soreness: take a full week at one step easier", "Grip failing before the lats do: add hang work, do not push through"]
+    }
+  ]
+}

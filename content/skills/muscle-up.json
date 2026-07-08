@@ -1,0 +1,72 @@
+{
+  "skillId": "muscle-up",
+  "name": "Bar Muscle-up",
+  "jointLoad": ["shoulder", "elbow", "wrist"],
+  "nodes": [
+    {
+      "id": "mu-1-pulling-power",
+      "name": "Pulling Power",
+      "prerequisites": ["pul-4-solid-pull-ups"],
+      "entryCriterion": {"metric": "reps", "value": 6, "exerciseId": "pull-up"},
+      "exitCriterion": {"metric": "reps", "value": 5, "exerciseId": "chest-to-bar-pull-up"},
+      "drills": {
+        "regression": {"exerciseId": "pull-up", "dosage": "4 x 5-6 strict with a fast pull, rest 2 min"},
+        "current": {"exerciseId": "chest-to-bar-pull-up", "dosage": "4 x 3-5 touching the sternum every rep, rest 2-3 min"},
+        "progression": {"exerciseId": "explosive-pull-up", "dosage": "4 x 2-3 fresh and fast, full rest, stop when height drops"}
+      },
+      "stopConditions": ["Pull height dropping rep to rep: speed work is done for the day", "Elbow ache the day after explosive sessions: halve the volume", "Kipping creeping in to reach the sternum"]
+    },
+    {
+      "id": "mu-2-dip-strength",
+      "name": "Dip Strength on the Bar",
+      "prerequisites": ["mu-1-pulling-power"],
+      "entryCriterion": {"metric": "reps", "value": 3, "exerciseId": "straight-bar-dip"},
+      "exitCriterion": {"metric": "reps", "value": 8, "exerciseId": "straight-bar-dip"},
+      "drills": {
+        "regression": {"exerciseId": "bench-dip", "dosage": "3 x 10-15 plus 3 x 15-20 s support hold on the bar"},
+        "current": {"exerciseId": "straight-bar-dip", "dosage": "4 x 4-8 full range, bar to lower chest, rest 2 min"},
+        "progression": {"exerciseId": "muscle-up-negative", "dosage": "2-3 x 1 slow negative, transition only, at the end of a fresh session"}
+      },
+      "stopConditions": ["Sharp pain at the front of the shoulder in the bottom of the dip", "Sternum or collarbone discomfort against the bar", "Wrist pain in bar support: adjust grip before adding volume"]
+    },
+    {
+      "id": "mu-3-transition",
+      "name": "Owning the Transition",
+      "prerequisites": ["mu-1-pulling-power", "mu-2-dip-strength"],
+      "entryCriterion": {"metric": "reps", "value": 5, "exerciseId": "explosive-pull-up"},
+      "exitCriterion": {"metric": "reps", "value": 3, "exerciseId": "muscle-up-negative"},
+      "drills": {
+        "regression": {"exerciseId": "explosive-pull-up", "dosage": "4 x 2-3 aiming bar to sternum or lower, full rest"},
+        "current": {"exerciseId": "muscle-up-negative", "dosage": "3-5 x 1 with a 3 s fight through the transition, rest 2-3 min"},
+        "progression": {"exerciseId": "band-assisted-muscle-up", "dosage": "3-5 singles with a medium band, focus on the lean over the bar"}
+      },
+      "stopConditions": ["Falling through the transition instead of resisting: not ready, go back to explosive pulls", "Sharp elbow or shoulder pain during the turnover", "More than 5 negatives in a session: this drill is expensive, keep it rare"]
+    },
+    {
+      "id": "mu-4-first-muscle-up",
+      "name": "First Muscle-up",
+      "prerequisites": ["mu-3-transition"],
+      "entryCriterion": {"metric": "reps", "value": 3, "exerciseId": "band-assisted-muscle-up"},
+      "exitCriterion": {"metric": "reps", "value": 1, "exerciseId": "bar-muscle-up"},
+      "drills": {
+        "regression": {"exerciseId": "band-assisted-muscle-up", "dosage": "3-5 clean singles, thinning the band each week it feels easy"},
+        "current": {"exerciseId": "bar-muscle-up", "dosage": "5-8 fresh attempts as singles, rest 3 min, stop while attempts still look sharp"},
+        "progression": {"exerciseId": "bar-muscle-up", "dosage": "2-3 singles with a smaller kip each session"}
+      },
+      "stopConditions": ["Three failed attempts in a row: done for the day, come back fresh", "Chicken-wing (one elbow over at a time): stop and return to band work, this is how elbows get hurt", "Any sharp pain in the shoulder or elbow during the turnover"]
+    },
+    {
+      "id": "mu-5-clean-reps",
+      "name": "Clean Consecutive Reps",
+      "prerequisites": ["mu-4-first-muscle-up"],
+      "entryCriterion": {"metric": "reps", "value": 1, "exerciseId": "bar-muscle-up"},
+      "exitCriterion": {"metric": "reps", "value": 3, "exerciseId": "bar-muscle-up"},
+      "drills": {
+        "regression": {"exerciseId": "band-assisted-muscle-up", "dosage": "3 x 2-3 with a thin band to groove linked reps"},
+        "current": {"exerciseId": "bar-muscle-up", "dosage": "4-6 x 1-2 with minimal swing, rest 3 min, quality over count"},
+        "progression": {"exerciseId": "weighted-pull-up", "dosage": "3 x 3-5 with 5-10 kg to keep raw pull growing"}
+      },
+      "stopConditions": ["Kip growing bigger to link reps instead of strength doing it", "Elbow or shoulder soreness that persists into the next day", "Form on rep 2 clearly worse than rep 1: stay with singles a little longer"]
+    }
+  ]
+}

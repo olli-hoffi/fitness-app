@@ -1,0 +1,110 @@
+{
+  "hybrid": {
+    "slots": [
+      {"type": "strength", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "strength", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-long", "intensity": "moderate", "durationClass": "long", "required": true, "anchor": true},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "short", "required": true, "anchor": false},
+      {"type": "skill", "intensity": "easy", "durationClass": "short", "required": false, "anchor": false}
+    ],
+    "minimumViable": [0, 2],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "base", "build", "deload"]
+  },
+  "running-event": {
+    "slots": [
+      {"type": "run-long", "intensity": "hard", "durationClass": "long", "required": true, "anchor": true},
+      {"type": "run-intervals", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "short", "required": false, "anchor": false},
+      {"type": "strength", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": false}
+    ],
+    "minimumViable": [0, 2],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "build", "peak", "deload"]
+  },
+  "running-base": {
+    "slots": [
+      {"type": "run-long", "intensity": "moderate", "durationClass": "long", "required": true, "anchor": true},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "short", "required": true, "anchor": false},
+      {"type": "strength", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "mobility", "intensity": "easy", "durationClass": "short", "required": false, "anchor": false}
+    ],
+    "minimumViable": [0, 1],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "base", "build", "deload"]
+  },
+  "strength": {
+    "slots": [
+      {"type": "strength", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": true},
+      {"type": "strength", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "strength", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "short", "required": true, "anchor": false},
+      {"type": "skill", "intensity": "easy", "durationClass": "short", "required": false, "anchor": false}
+    ],
+    "minimumViable": [0, 2],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "base", "build", "deload"]
+  },
+  "calisthenics-skill": {
+    "slots": [
+      {"type": "skill", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": true},
+      {"type": "skill", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "skill", "intensity": "easy", "durationClass": "short", "required": false, "anchor": false},
+      {"type": "strength", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "short", "required": true, "anchor": false}
+    ],
+    "minimumViable": [0, 3],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "base", "build", "deload"]
+  },
+  "body-composition": {
+    "nutritionEmphasis": true,
+    "slots": [
+      {"type": "strength", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": true},
+      {"type": "strength", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-easy", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-easy", "intensity": "moderate", "durationClass": "short", "required": true, "anchor": false},
+      {"type": "mobility", "intensity": "easy", "durationClass": "short", "required": false, "anchor": false}
+    ],
+    "minimumViable": [0, 2],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "base", "build", "deload"]
+  },
+  "recovery": {
+    "returnToTraining": "Stay here until sleep is stable, soreness has settled, and pain is absent for a full week; then re-enter your normal mode on its deload variant.",
+    "slots": [
+      {"type": "recovery", "intensity": "easy", "durationClass": "short", "required": true, "anchor": true},
+      {"type": "mobility", "intensity": "easy", "durationClass": "short", "required": true, "anchor": false},
+      {"type": "recovery", "intensity": "easy", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "mobility", "intensity": "easy", "durationClass": "short", "required": false, "anchor": false}
+    ],
+    "minimumViable": [0],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "base", "base", "base"]
+  },
+  "maintenance": {
+    "slots": [
+      {"type": "strength", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": true},
+      {"type": "run-easy", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "recovery", "intensity": "easy", "durationClass": "short", "required": true, "anchor": false}
+    ],
+    "minimumViable": [0, 1],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "base", "base", "base"]
+  },
+  "marathon": {
+    "slots": [
+      {"type": "run-long", "intensity": "hard", "durationClass": "long", "required": true, "anchor": true},
+      {"type": "run-mp", "intensity": "hard", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-intervals", "intensity": "hard", "durationClass": "medium", "required": false, "anchor": false},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "medium", "required": true, "anchor": false},
+      {"type": "run-easy", "intensity": "easy", "durationClass": "short", "required": false, "anchor": false},
+      {"type": "strength", "intensity": "moderate", "durationClass": "medium", "required": true, "anchor": false}
+    ],
+    "minimumViable": [0, 1],
+    "deloadVariant": {"volumeFactor": 0.55, "maxIntensity": "moderate"},
+    "blockCycle": ["base", "base", "build", "deload"]
+  }
+}

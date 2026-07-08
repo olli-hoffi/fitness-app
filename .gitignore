@@ -1,0 +1,8 @@
+data/
+web/node_modules/
+web/dist/
+web/dev-dist/
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

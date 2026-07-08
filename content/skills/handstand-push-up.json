@@ -1,0 +1,59 @@
+{
+  "skillId": "handstand-push-up",
+  "name": "Handstand Push-up",
+  "jointLoad": ["wrist", "shoulder", "elbow"],
+  "nodes": [
+    {
+      "id": "hspu-1-pike-strength",
+      "name": "Pike Pressing Base",
+      "prerequisites": ["hs-1-wrists-and-line"],
+      "entryCriterion": {"metric": "reps", "value": 8, "exerciseId": "push-up"},
+      "exitCriterion": {"metric": "reps", "value": 8, "exerciseId": "pike-push-up"},
+      "drills": {
+        "regression": {"exerciseId": "push-up", "dosage": "3 x 8-12 strict, rest 90 s"},
+        "current": {"exerciseId": "pike-push-up", "dosage": "4 x 5-8 with the head touching the floor between the hands, rest 2 min"},
+        "progression": {"exerciseId": "elevated-pike-push-up", "dosage": "2 x 3-5 with the feet on a low box"}
+      },
+      "stopConditions": ["Neck taking the landing instead of the arms controlling the descent", "Wrist pain beyond mild stretch", "Elbows flaring straight out and shoulders complaining"]
+    },
+    {
+      "id": "hspu-2-elevated-pike",
+      "name": "Elevated Pike Press",
+      "prerequisites": ["hspu-1-pike-strength"],
+      "entryCriterion": {"metric": "reps", "value": 5, "exerciseId": "elevated-pike-push-up"},
+      "exitCriterion": {"metric": "reps", "value": 8, "exerciseId": "elevated-pike-push-up"},
+      "drills": {
+        "regression": {"exerciseId": "pike-push-up", "dosage": "3 x 8-10 full range as a volume back-off"},
+        "current": {"exerciseId": "elevated-pike-push-up", "dosage": "4 x 5-8 hips stacked over shoulders, rest 2-3 min"},
+        "progression": {"exerciseId": "wall-handstand-push-up-negative", "dosage": "2 x 1-2 slow negatives with a pad under the head"}
+      },
+      "stopConditions": ["Hips drifting back so the press turns horizontal", "Sharp shoulder pain in the bottom position", "Head bailing to the floor uncontrolled on fatigue reps"]
+    },
+    {
+      "id": "hspu-3-wall-negatives",
+      "name": "Wall Negatives",
+      "prerequisites": ["hspu-2-elevated-pike", "hs-3-wall-handstand"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 45, "exerciseId": "wall-handstand-hold"},
+      "exitCriterion": {"metric": "reps", "value": 5, "exerciseId": "wall-handstand-push-up-negative"},
+      "drills": {
+        "regression": {"exerciseId": "elevated-pike-push-up", "dosage": "4 x 6-8 keeping vertical pressing volume up"},
+        "current": {"exerciseId": "wall-handstand-push-up-negative", "dosage": "4 x 2-3 negatives at 3-5 s each, pad under the head, rest 2-3 min"},
+        "progression": {"exerciseId": "wall-handstand-push-up", "dosage": "1-2 fresh single attempts at the start of a session"}
+      },
+      "stopConditions": ["Free-falling the last third of the negative: not ready, back to elevated pikes", "Neck compression or pain on head contact: raise the pad, stop for the day if it repeats", "Wrist ache building across sets"]
+    },
+    {
+      "id": "hspu-4-wall-hspu",
+      "name": "Wall Handstand Push-ups",
+      "prerequisites": ["hspu-3-wall-negatives"],
+      "entryCriterion": {"metric": "reps", "value": 1, "exerciseId": "wall-handstand-push-up"},
+      "exitCriterion": {"metric": "reps", "value": 5, "exerciseId": "wall-handstand-push-up"},
+      "drills": {
+        "regression": {"exerciseId": "wall-handstand-push-up-negative", "dosage": "3 x 3 slow negatives when full reps stall"},
+        "current": {"exerciseId": "wall-handstand-push-up", "dosage": "4-5 x 1-3 strict, 1-2 reps in reserve, rest 3 min, 2 sessions per week"},
+        "progression": {"exerciseId": "wall-handstand-push-up", "dosage": "add a small parallette deficit once 3 x 5 flat reps are clean"}
+      },
+      "stopConditions": ["Grinding to failure upside down: never do it, always keep a rep in reserve", "Bouncing the head off the floor to start the press", "Shoulder or neck pain during or after: rest 48 h, come back one step easier"]
+    }
+  ]
+}

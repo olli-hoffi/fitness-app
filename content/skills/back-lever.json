@@ -1,0 +1,72 @@
+{
+  "skillId": "back-lever",
+  "name": "Back Lever",
+  "jointLoad": ["shoulder", "elbow"],
+  "nodes": [
+    {
+      "id": "bl-1-german-hang",
+      "name": "German Hang Foundation",
+      "prerequisites": ["pul-1-hang-and-scap"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 20, "exerciseId": "dead-hang"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 20, "exerciseId": "german-hang"},
+      "drills": {
+        "regression": {"exerciseId": "shoulder-dislocates", "dosage": "3 x 8 slow arcs daily, narrowing the grip over weeks"},
+        "current": {"exerciseId": "german-hang", "dosage": "3 x 10-20 s, lower in slowly, exit by rolling back out, rest 2 min"},
+        "progression": {"exerciseId": "skin-the-cat", "dosage": "2 x 2-3 slow rolls with a pause at the bottom"}
+      },
+      "stopConditions": ["Sharp pain at the front of the shoulder or in the biceps: exit immediately, this position loads the biceps tendon", "Numbness in the hands", "Dropping out of the hang instead of rolling out: practice lower first"]
+    },
+    {
+      "id": "bl-2-skin-the-cat",
+      "name": "Skin the Cat",
+      "prerequisites": ["bl-1-german-hang"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 15, "exerciseId": "german-hang"},
+      "exitCriterion": {"metric": "reps", "value": 5, "exerciseId": "skin-the-cat"},
+      "drills": {
+        "regression": {"exerciseId": "german-hang", "dosage": "3 x 20-30 s comfortable hangs"},
+        "current": {"exerciseId": "skin-the-cat", "dosage": "3-4 x 3 slow rolls, 3 s pause in the german hang, rest 2 min"},
+        "progression": {"exerciseId": "tuck-back-lever", "dosage": "2 x 5-8 s stopping at horizontal on the roll back"}
+      },
+      "stopConditions": ["Any biceps or front-of-shoulder pain during the roll", "Losing control of the roll speed", "Elbow soreness the day after: reduce to 2 sets and rebuild"]
+    },
+    {
+      "id": "bl-3-tuck-back-lever",
+      "name": "Tuck Back Lever",
+      "prerequisites": ["bl-2-skin-the-cat"],
+      "entryCriterion": {"metric": "reps", "value": 3, "exerciseId": "skin-the-cat"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 15, "exerciseId": "tuck-back-lever"},
+      "drills": {
+        "regression": {"exerciseId": "skin-the-cat", "dosage": "3 x 3 slow rolls as a warm-up and fallback"},
+        "current": {"exerciseId": "tuck-back-lever", "dosage": "5 x 8-12 s, arms locked straight, rest 2-3 min, 2 sessions per week"},
+        "progression": {"exerciseId": "advanced-tuck-back-lever", "dosage": "2 x 5 s opening the hips slightly"}
+      },
+      "stopConditions": ["Elbows bending under load: end the set, bent-arm back lever work strains the biceps tendon", "Sharp biceps pain at any point: stop the session", "Shaking so hard the shape cannot be judged"]
+    },
+    {
+      "id": "bl-4-advanced-tuck",
+      "name": "Advanced Tuck Back Lever",
+      "prerequisites": ["bl-3-tuck-back-lever"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 15, "exerciseId": "tuck-back-lever"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 10, "exerciseId": "advanced-tuck-back-lever"},
+      "drills": {
+        "regression": {"exerciseId": "tuck-back-lever", "dosage": "4 x 12-15 s for volume"},
+        "current": {"exerciseId": "advanced-tuck-back-lever", "dosage": "5 x 6-10 s, glutes tight to hold hip extension, rest 2-3 min"},
+        "progression": {"exerciseId": "straddle-back-lever", "dosage": "2 x 3-5 s attempts when completely fresh"}
+      },
+      "stopConditions": ["Biceps or inner-elbow soreness that carries into the next day: drop back a node for a week", "Hips refolding to tuck mid hold: hold is over, rest fully", "Lower back pinching in the extended position"]
+    },
+    {
+      "id": "bl-5-straddle-to-full",
+      "name": "Straddle to Full Back Lever",
+      "prerequisites": ["bl-4-advanced-tuck"],
+      "entryCriterion": {"metric": "holdSeconds", "value": 10, "exerciseId": "advanced-tuck-back-lever"},
+      "exitCriterion": {"metric": "holdSeconds", "value": 5, "exerciseId": "back-lever-hold"},
+      "drills": {
+        "regression": {"exerciseId": "advanced-tuck-back-lever", "dosage": "4 x 10 s clean line"},
+        "current": {"exerciseId": "straddle-back-lever", "dosage": "5 x 5-8 s, narrowing the straddle over weeks, rest 3 min"},
+        "progression": {"exerciseId": "back-lever-hold", "dosage": "3 x 3-5 s full attempts, always exiting through a controlled german hang"}
+      },
+      "stopConditions": ["Any sharp biceps pain: stop immediately and rest several days, this is the classic back lever injury", "Elbows unlocking as legs extend", "Total weekly straight-arm volume creeping up while the elbows ache: cap it"]
+    }
+  ]
+}
